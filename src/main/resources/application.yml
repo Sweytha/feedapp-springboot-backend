@@ -6,7 +6,7 @@ logging.level:
  # Active Profile
 spring:
   profiles:
-    active: default
+    active: test
     
 
 # Banner Text
@@ -23,8 +23,8 @@ spring:
     
 # Email Settings
   mail:
-    username: academymailsender@gmail.com
-    password: ctplgqwewdpwrqqe
+    username: obsidi.academy@gmail.com
+    password: ouanitsfezzffbvn
     host: smtp.gmail.com
     port: 587
     protocol: smtp
@@ -87,7 +87,7 @@ spring:
   
 # Database Settings 
   datasource:
-    url: jdbc:postgresql://localhost:5432/feedApp
+    url: jdbc:postgresql://localhost:5432/feedAppModal
     username: postgres
     password: pg123
     hikari:
