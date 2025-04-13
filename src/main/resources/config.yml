@@ -9,7 +9,7 @@ jwt:
     /user/login,
     /user/signup,
     /user/reset/*,
-    /test/**,
+    /user/test/**,
     /actuator/**,
     /error
     
