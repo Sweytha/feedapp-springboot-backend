@@ -23,8 +23,8 @@ spring:
     
 # Email Settings
   mail:
-    username: academymailsender@gmail.com
-    password: ctplgqwewdpwrqqe
+    username: obsidi.academy@gmail.com
+    password: ouanitsfezzffbvn
     host: smtp.gmail.com
     port: 587
     protocol: smtp
