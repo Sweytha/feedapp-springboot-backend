@@ -6,7 +6,7 @@ logging.level:
  # Active Profile
 spring:
   profiles:
-    active: prod
+    active: default
     
 
 # Banner Text
@@ -87,9 +87,9 @@ spring:
   
 # Database Settings 
   datasource:
-    url: jdbc:postgresql://bptndb.cpe8mm640c7k.us-east-2.rds.amazonaws.com/feedApp
+    url: jdbc:postgresql://localhost:5432/feedApp
     username: postgres
-    password: postgres
+    password: pg123
     hikari:
       maximum-pool-size: 2
   jpa:

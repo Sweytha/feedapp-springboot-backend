@@ -15,7 +15,7 @@ jwt:
     
 # Client Configuration  
 client:
-  url: http://feedappfront-01.s3-website.us-east-2.amazonaws.com
+  url: http://localhost:3000
   email:
     verify: 
       param: user/verifyEmail
